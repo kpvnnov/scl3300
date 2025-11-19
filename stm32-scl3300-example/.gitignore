@@ -1,0 +1,7 @@
+Debug/*
+DebugBootloader/*
+Release/*
+ReleaseBootloader/*
+Core/Inc/Backup/*
+Core/Src/Backup/*
+.pio
